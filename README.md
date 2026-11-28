@@ -4,6 +4,8 @@ Every problem deserves a better solution.
 
 SolveSphere is a place to share real problems, find people tackling the same issues, and compare software by the job it can do. The Next.js frontend uses a FastAPI and PostgreSQL backend for problems, discussions, accounts, saved libraries, and moderation.
 
+## Deployed Link: https://solvesphere-ten.vercel.app/
+
 ## Run locally on Windows
 
 Use two Command Prompt windows. Start in the project root each time.
