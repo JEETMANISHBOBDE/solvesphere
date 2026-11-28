@@ -1,0 +1,13 @@
+.env*
+**/.env*
+node_modules/
+.next/
+.vercel/
+preview/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+*.tsbuildinfo
+*.db
+*.sqlite3
+*.pem

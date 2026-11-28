@@ -1,0 +1,7 @@
+[tool.vercel.scripts]
+build = "python -m scripts.migrate"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

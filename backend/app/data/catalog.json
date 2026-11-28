@@ -1,0 +1,752 @@
+[
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "initials": "N",
+    "category": "Workspace",
+    "tagline": "Collect docs, project plans and team knowledge in one workspace.",
+    "best_for": "Teams that need a shared home for project context and documentation.",
+    "categories": [
+      "productivity",
+      "business",
+      "education"
+    ],
+    "tags": [
+      "documentation",
+      "wiki",
+      "projects",
+      "notes"
+    ],
+    "url": "https://www.notion.com/product",
+    "accent": "#dedbd1"
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "initials": "Z",
+    "category": "Automation",
+    "tagline": "Connect online apps and automate repeated tasks between them.",
+    "best_for": "Workflows that move the same information between software tools.",
+    "categories": [
+      "technology",
+      "business",
+      "productivity"
+    ],
+    "tags": [
+      "automation",
+      "integrations",
+      "handoffs",
+      "no-code"
+    ],
+    "url": "https://zapier.com/",
+    "accent": "#ff966a"
+  },
+  {
+    "slug": "calendly",
+    "name": "Calendly",
+    "initials": "C",
+    "category": "Scheduling",
+    "tagline": "Let people pick available times through a booking link.",
+    "best_for": "Teams and individuals coordinating meetings without email back-and-forth.",
+    "categories": [
+      "business",
+      "productivity"
+    ],
+    "tags": [
+      "scheduling",
+      "appointments",
+      "availability",
+      "booking"
+    ],
+    "url": "https://calendly.com/",
+    "accent": "#97bcff"
+  },
+  {
+    "slug": "wave",
+    "name": "Wave",
+    "initials": "W",
+    "category": "Invoicing",
+    "tagline": "Create and send invoices and keep track of customer payments.",
+    "best_for": "Small businesses that need a dedicated invoicing workflow.",
+    "categories": [
+      "finance",
+      "business"
+    ],
+    "tags": [
+      "invoices",
+      "payments",
+      "bookkeeping"
+    ],
+    "url": "https://www.waveapps.com/invoicing",
+    "accent": "#84e4d1"
+  },
+  {
+    "slug": "obsidian",
+    "name": "Obsidian",
+    "initials": "O",
+    "category": "Notes",
+    "tagline": "Keep notes in local Markdown files and connect them with links.",
+    "best_for": "Researchers and writers building a personal reference library.",
+    "categories": [
+      "education",
+      "productivity",
+      "technology"
+    ],
+    "tags": [
+      "notes",
+      "markdown",
+      "research",
+      "local-first"
+    ],
+    "url": "https://obsidian.md/",
+    "accent": "#c4abff"
+  },
+  {
+    "slug": "todoist",
+    "name": "Todoist",
+    "initials": "T",
+    "category": "Task management",
+    "tagline": "Organize tasks, deadlines and recurring work into projects.",
+    "best_for": "Individuals and teams tracking action items and recurring responsibilities.",
+    "categories": [
+      "productivity",
+      "lifestyle",
+      "business"
+    ],
+    "tags": [
+      "tasks",
+      "deadlines",
+      "habits",
+      "planning"
+    ],
+    "url": "https://www.todoist.com/",
+    "accent": "#f5998b"
+  },
+  {
+    "slug": "anki",
+    "name": "Anki",
+    "initials": "A",
+    "category": "Learning",
+    "tagline": "Review flashcards on a spaced-repetition schedule.",
+    "best_for": "Students and independent learners who need to retain material over time.",
+    "categories": [
+      "education"
+    ],
+    "tags": [
+      "study",
+      "flashcards",
+      "revision",
+      "spaced repetition"
+    ],
+    "url": "https://apps.ankiweb.net/",
+    "accent": "#a1c0f4"
+  },
+  {
+    "slug": "google-forms",
+    "name": "Google Forms",
+    "initials": "F",
+    "category": "Forms",
+    "tagline": "Build shareable forms and collect structured responses.",
+    "best_for": "Groups gathering feedback, registrations or lightweight survey responses.",
+    "categories": [
+      "business",
+      "education",
+      "other"
+    ],
+    "tags": [
+      "forms",
+      "feedback",
+      "survey",
+      "registration"
+    ],
+    "url": "https://www.google.com/forms/about/",
+    "accent": "#c2a4ff"
+  },
+  {
+    "slug": "figjam",
+    "name": "FigJam",
+    "initials": "Fj",
+    "category": "Collaboration",
+    "tagline": "Bring a team into a shared whiteboard for brainstorming and planning.",
+    "best_for": "Groups mapping processes or exploring ideas together in real time.",
+    "categories": [
+      "technology",
+      "business",
+      "education"
+    ],
+    "tags": [
+      "whiteboard",
+      "brainstorming",
+      "teamwork",
+      "workshops"
+    ],
+    "url": "https://www.figma.com/figjam/",
+    "accent": "#efb7ef"
+  },
+  {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "initials": "B",
+    "category": "Password management",
+    "tagline": "Keep passwords in an encrypted vault that can sync across devices.",
+    "best_for": "People consolidating logins or sharing access through a password manager.",
+    "categories": [
+      "technology",
+      "lifestyle"
+    ],
+    "tags": [
+      "passwords",
+      "vault",
+      "logins",
+      "security"
+    ],
+    "url": "https://bitwarden.com/",
+    "accent": "#9cc7ff"
+  },
+  {
+    "slug": "trello",
+    "name": "Trello",
+    "initials": "Tr",
+    "category": "Kanban",
+    "tagline": "Move cards across boards to show what’s planned, in progress, and done.",
+    "best_for": "Teams who want a visual workflow without a complicated project setup.",
+    "categories": [
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "kanban",
+      "boards",
+      "task tracking",
+      "workflow"
+    ],
+    "url": "https://www.atlassian.com/software/trello",
+    "accent": "#96baff"
+  },
+  {
+    "slug": "linear",
+    "name": "Linear",
+    "initials": "L",
+    "category": "Issue tracking",
+    "tagline": "Track software issues, projects, and development cycles.",
+    "best_for": "Product teams organizing bugs, feature requests, and releases.",
+    "categories": [
+      "technology",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "bugs",
+      "triage",
+      "sprints",
+      "roadmap"
+    ],
+    "url": "https://linear.app/",
+    "accent": "#c1baff"
+  },
+  {
+    "slug": "airtable",
+    "name": "Airtable",
+    "initials": "At",
+    "category": "Databases",
+    "tagline": "Turn structured records into views and workflows your team can share.",
+    "best_for": "Teams who’ve outgrown spreadsheets for tracking inventory, content, or operations.",
+    "categories": [
+      "business",
+      "productivity",
+      "technology"
+    ],
+    "tags": [
+      "records",
+      "inventory",
+      "spreadsheets",
+      "database"
+    ],
+    "url": "https://www.airtable.com/",
+    "accent": "#f8d084"
+  },
+  {
+    "slug": "ticktick",
+    "name": "TickTick",
+    "initials": "Ti",
+    "category": "Task management",
+    "tagline": "Put to-dos, reminders, and calendar events next to one another.",
+    "best_for": "People who need one place for personal planning and recurring tasks.",
+    "categories": [
+      "productivity",
+      "lifestyle"
+    ],
+    "tags": [
+      "calendar",
+      "reminders",
+      "habits",
+      "tasks"
+    ],
+    "url": "https://ticktick.com/",
+    "accent": "#a8bdff"
+  },
+  {
+    "slug": "toggl-track",
+    "name": "Toggl Track",
+    "initials": "Tg",
+    "category": "Time tracking",
+    "tagline": "Record time spent on projects and review it in reports.",
+    "best_for": "Freelancers and teams tracking hours across clients and assignments.",
+    "categories": [
+      "business",
+      "productivity",
+      "finance"
+    ],
+    "tags": [
+      "timesheets",
+      "time tracking",
+      "billable hours",
+      "reports"
+    ],
+    "url": "https://toggl.com/track/",
+    "accent": "#f9b4d7"
+  },
+  {
+    "slug": "microsoft-to-do",
+    "name": "Microsoft To Do",
+    "initials": "Td",
+    "category": "Task management",
+    "tagline": "Make daily plans and share task lists with other people.",
+    "best_for": "People who want simple checklists in a Microsoft workflow.",
+    "categories": [
+      "productivity",
+      "lifestyle"
+    ],
+    "tags": [
+      "checklists",
+      "reminders",
+      "daily planning",
+      "tasks"
+    ],
+    "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-to-do-list-app",
+    "accent": "#a4ccff"
+  },
+  {
+    "slug": "github-issues",
+    "name": "GitHub Issues",
+    "initials": "GH",
+    "category": "Issue tracking",
+    "tagline": "Track bugs and requests close to the code they affect.",
+    "best_for": "Software projects that need a shared place for reports, labels, and discussion.",
+    "categories": [
+      "technology"
+    ],
+    "tags": [
+      "bug reports",
+      "triage",
+      "development",
+      "collaboration"
+    ],
+    "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues",
+    "accent": "#d2dfd5"
+  },
+  {
+    "slug": "sentry",
+    "name": "Sentry",
+    "initials": "Se",
+    "category": "Error monitoring",
+    "tagline": "Collect application errors with context for debugging.",
+    "best_for": "Engineering teams trying to see which errors affect users after a release.",
+    "categories": [
+      "technology"
+    ],
+    "tags": [
+      "exceptions",
+      "errors",
+      "debugging",
+      "observability"
+    ],
+    "url": "https://sentry.io/welcome/",
+    "accent": "#eca9db"
+  },
+  {
+    "slug": "tailscale",
+    "name": "Tailscale",
+    "initials": "Ts",
+    "category": "Networking",
+    "tagline": "Connect approved devices and services across networks.",
+    "best_for": "Teams managing remote access to private development or office resources.",
+    "categories": [
+      "technology",
+      "business"
+    ],
+    "tags": [
+      "remote access",
+      "vpn",
+      "private network",
+      "devices"
+    ],
+    "url": "https://tailscale.com/",
+    "accent": "#bfd3fb"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "initials": "n8",
+    "category": "Automation",
+    "tagline": "Connect services, APIs, and conditional steps in a visual workflow.",
+    "best_for": "Teams that need configurable automation for multi-step handoffs.",
+    "categories": [
+      "technology",
+      "productivity",
+      "business"
+    ],
+    "tags": [
+      "automation",
+      "apis",
+      "integrations",
+      "workflows"
+    ],
+    "url": "https://n8n.io/",
+    "accent": "#ffb3b7"
+  },
+  {
+    "slug": "moodle",
+    "name": "Moodle",
+    "initials": "M",
+    "category": "Course management",
+    "tagline": "Organize course material, assignments, and assessments online.",
+    "best_for": "Educators running a structured course or training program.",
+    "categories": [
+      "education",
+      "business"
+    ],
+    "tags": [
+      "learning management",
+      "courses",
+      "assessments",
+      "training"
+    ],
+    "url": "https://moodle.org/",
+    "accent": "#f7ba81"
+  },
+  {
+    "slug": "google-classroom",
+    "name": "Google Classroom",
+    "initials": "Gc",
+    "category": "Classroom management",
+    "tagline": "Distribute assignments, collect submissions, and give feedback in one class space.",
+    "best_for": "Teachers already using Google Workspace for Education.",
+    "categories": [
+      "education"
+    ],
+    "tags": [
+      "assignments",
+      "grading",
+      "classroom",
+      "lessons"
+    ],
+    "url": "https://edu.google.com/workspace-for-education/products/classroom/",
+    "accent": "#a5deb7"
+  },
+  {
+    "slug": "zotero",
+    "name": "Zotero",
+    "initials": "Zo",
+    "category": "Research",
+    "tagline": "Collect sources and create citations and bibliographies from a research library.",
+    "best_for": "Students, researchers, and writers managing many references.",
+    "categories": [
+      "education",
+      "productivity"
+    ],
+    "tags": [
+      "references",
+      "citations",
+      "bibliography",
+      "research"
+    ],
+    "url": "https://www.zotero.org/",
+    "accent": "#f5a7a0"
+  },
+  {
+    "slug": "hubspot-crm",
+    "name": "HubSpot CRM",
+    "initials": "Hu",
+    "category": "Customer management",
+    "tagline": "Track contacts, conversations, and sales opportunities in one place.",
+    "best_for": "Teams keeping up with prospects and customer follow-ups.",
+    "categories": [
+      "business"
+    ],
+    "tags": [
+      "crm",
+      "sales",
+      "pipeline",
+      "contacts"
+    ],
+    "url": "https://www.hubspot.com/products/crm",
+    "accent": "#ffb896"
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "initials": "Sl",
+    "category": "Team messaging",
+    "tagline": "Organize team conversations in channels and threads.",
+    "best_for": "Teams that need a searchable place for ongoing coordination and decisions.",
+    "categories": [
+      "business",
+      "productivity",
+      "technology"
+    ],
+    "tags": [
+      "team chat",
+      "channels",
+      "messages",
+      "collaboration"
+    ],
+    "url": "https://slack.com/",
+    "accent": "#e8b9f3"
+  },
+  {
+    "slug": "asana",
+    "name": "Asana",
+    "initials": "As",
+    "category": "Project management",
+    "tagline": "Assign work, plan deadlines, and track progress across projects.",
+    "best_for": "Teams coordinating responsibilities and handoffs across departments.",
+    "categories": [
+      "business",
+      "productivity"
+    ],
+    "tags": [
+      "projects",
+      "tasks",
+      "dependencies",
+      "planning"
+    ],
+    "url": "https://asana.com/",
+    "accent": "#f6b2b4"
+  },
+  {
+    "slug": "miro",
+    "name": "Miro",
+    "initials": "Mi",
+    "category": "Whiteboards",
+    "tagline": "Map ideas, processes, and decisions on a shared canvas.",
+    "best_for": "Teams running workshops or drawing out how a workflow fits together.",
+    "categories": [
+      "business",
+      "education",
+      "productivity",
+      "other"
+    ],
+    "tags": [
+      "whiteboard",
+      "diagrams",
+      "workshops",
+      "facilitation"
+    ],
+    "url": "https://miro.com/",
+    "accent": "#f5df8b"
+  },
+  {
+    "slug": "tally",
+    "name": "Tally",
+    "initials": "Ta",
+    "category": "Forms",
+    "tagline": "Build online forms for collecting responses, registrations, and requests.",
+    "best_for": "People who need a simple intake form they can share by link.",
+    "categories": [
+      "business",
+      "education",
+      "other"
+    ],
+    "tags": [
+      "forms",
+      "surveys",
+      "intake",
+      "feedback"
+    ],
+    "url": "https://tally.so/",
+    "accent": "#c9b6f4"
+  },
+  {
+    "slug": "gnucash",
+    "name": "GnuCash",
+    "initials": "Gn",
+    "category": "Bookkeeping",
+    "tagline": "Use double-entry ledgers to track accounts, income, and expenses.",
+    "best_for": "People or small organizations who want desktop bookkeeping software.",
+    "categories": [
+      "finance",
+      "business"
+    ],
+    "tags": [
+      "accounting",
+      "ledger",
+      "bookkeeping",
+      "expenses"
+    ],
+    "url": "https://www.gnucash.org/",
+    "accent": "#d5d693"
+  },
+  {
+    "slug": "actual-budget",
+    "name": "Actual Budget",
+    "initials": "Ab",
+    "category": "Budgeting",
+    "tagline": "Plan spending by putting available money into budget categories.",
+    "best_for": "People budgeting for household expenses and savings goals.",
+    "categories": [
+      "finance",
+      "lifestyle"
+    ],
+    "tags": [
+      "envelope budgeting",
+      "budgets",
+      "spending",
+      "expenses"
+    ],
+    "url": "https://actualbudget.org/",
+    "accent": "#9bd6c2"
+  },
+  {
+    "slug": "expensify",
+    "name": "Expensify",
+    "initials": "Ex",
+    "category": "Expense management",
+    "tagline": "Collect receipts and organize expense reports and reimbursements.",
+    "best_for": "Teams submitting work expenses or handling regular business travel.",
+    "categories": [
+      "finance",
+      "business"
+    ],
+    "tags": [
+      "receipts",
+      "reimbursements",
+      "travel expenses",
+      "expense reports"
+    ],
+    "url": "https://www.expensify.com/",
+    "accent": "#a9e7a5"
+  },
+  {
+    "slug": "home-assistant",
+    "name": "Home Assistant",
+    "initials": "Ha",
+    "category": "Home automation",
+    "tagline": "Bring compatible household devices into one dashboard and create automations.",
+    "best_for": "People managing several smart-home devices and routines.",
+    "categories": [
+      "lifestyle",
+      "technology"
+    ],
+    "tags": [
+      "smart home",
+      "sensors",
+      "automation",
+      "routines"
+    ],
+    "url": "https://www.home-assistant.io/",
+    "accent": "#a6dcf6"
+  },
+  {
+    "slug": "paprika",
+    "name": "Paprika",
+    "initials": "Pa",
+    "category": "Meal planning",
+    "tagline": "Save recipes, plan meals, and create grocery lists from ingredients.",
+    "best_for": "Households organizing meals and shopping across the week.",
+    "categories": [
+      "lifestyle"
+    ],
+    "tags": [
+      "recipes",
+      "meals",
+      "groceries",
+      "cooking"
+    ],
+    "url": "https://www.paprikaapp.com/",
+    "accent": "#f0a69d"
+  },
+  {
+    "slug": "google-keep",
+    "name": "Google Keep",
+    "initials": "Gk",
+    "category": "Notes and lists",
+    "tagline": "Capture quick notes, shared lists, and reminders.",
+    "best_for": "People keeping track of lightweight checklists and ideas across devices.",
+    "categories": [
+      "lifestyle",
+      "productivity",
+      "education"
+    ],
+    "tags": [
+      "notes",
+      "checklists",
+      "reminders",
+      "shopping"
+    ],
+    "url": "https://workspace.google.com/products/keep/",
+    "accent": "#f3d883"
+  },
+  {
+    "slug": "simplybook",
+    "name": "SimplyBook.me",
+    "initials": "Sb",
+    "category": "Appointment booking",
+    "tagline": "Publish appointment availability and collect bookings through a scheduling page.",
+    "best_for": "Consultations and appointment-based services coordinating availability.",
+    "categories": [
+      "healthcare",
+      "business",
+      "lifestyle"
+    ],
+    "tags": [
+      "booking",
+      "appointments",
+      "scheduling",
+      "availability"
+    ],
+    "url": "https://simplybook.me/en/",
+    "accent": "#a4b8f9"
+  },
+  {
+    "slug": "openemr",
+    "name": "OpenEMR",
+    "initials": "OE",
+    "category": "Practice management",
+    "tagline": "Run a practice management and electronic health record system.",
+    "best_for": "Clinics evaluating administrative scheduling, billing, and records software.",
+    "categories": [
+      "healthcare"
+    ],
+    "tags": [
+      "practice management",
+      "clinic",
+      "scheduling",
+      "billing"
+    ],
+    "url": "https://www.open-emr.org/",
+    "accent": "#a3dfca"
+  },
+  {
+    "slug": "drawio",
+    "name": "draw.io",
+    "initials": "Di",
+    "category": "Diagrams",
+    "tagline": "Draw flowcharts, system diagrams, and process maps.",
+    "best_for": "People who need to explain a process or map something that’s hard to describe in text.",
+    "categories": [
+      "technology",
+      "education",
+      "other",
+      "business"
+    ],
+    "tags": [
+      "diagramming",
+      "flowchart",
+      "process map",
+      "systems"
+    ],
+    "url": "https://www.drawio.com/",
+    "accent": "#ffc08a"
+  }
+]
